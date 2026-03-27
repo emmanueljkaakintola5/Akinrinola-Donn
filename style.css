@@ -1,0 +1,22 @@
+
+.navbar{
+width: 100%;
+    height: 90%;
+    background-color: aqua;
+    display: flex;
+    justify-content: space-around;
+}
+.menu {
+display: flex;
+gap: 30px;
+align-items: center;
+list-style: none;
+}
+.botton{
+    height: 50;
+    padding: 10;
+    border: 1px solid black;
+    background-color: blue;
+    
+
+}
